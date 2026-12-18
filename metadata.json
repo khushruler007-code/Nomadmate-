@@ -1,0 +1,6 @@
+{
+  "name": "nomadmate",
+  "description": "Curated community group trips and bookmybucketlist adventure experiences by nomadmate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
